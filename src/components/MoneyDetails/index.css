@@ -1,0 +1,43 @@
+.Balance {
+  border: 2px solid #84cc16;
+  background-color: #dff8ce;
+}
+.Income {
+  border: 2px solid #06b6d4;
+  background-color: #cceefd;
+}
+.Expenses {
+  border: 2px solid #7c3aed;
+  background-color: #d5e2ff;
+}
+
+.money-card {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  flex-grow: 1;
+  padding: 8px;
+  /* border: 3px solid #8decec; */
+  border-radius: 16px;
+  /* background-color: lightcyan; */
+}
+
+.money-card-logo {
+  width: 60px;
+  height: 60px;
+}
+
+.money-card-details-type {
+  font-size: 0.7rem;
+}
+.money-card-details-amount {
+  font-size: 0.9rem;
+  padding: 0;
+  margin: 0;
+}
+@media screen and (min-width: 768px) {
+  .money-card {
+    width: 32%;
+    padding: 12px;
+  }
+}

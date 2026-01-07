@@ -1,0 +1,13 @@
+.transaction-items {
+  display: flex;
+  gap: 16px;
+  justify-content: space-around;
+  /* margin: auto; */
+  padding: 0;
+  width: 60%;
+}
+
+.history-delete-icon {
+  width: 20px;
+  height: 20px;
+}
